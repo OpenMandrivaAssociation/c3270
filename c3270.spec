@@ -16,7 +16,7 @@ BuildRequires:	slibtool
 BuildRequires:	make
 BuildRequires:	ncursesw-devel
 BuildRequires:	readline-devel
-BuildRequires:	openssl-devel
+BuildRequires:	pkgconfig(openssl)
 BuildRoot:	%{_tmppath}/%{name}-%{version}-root
 
 %description
