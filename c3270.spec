@@ -7,6 +7,7 @@ Group:		Terminals
 URL:		https://www.geocities.com/SiliconValley/Peaks/7814/
 Source0:	http://downloads.sourceforge.net/project/x3270/x3270/%version/suite3270-%version.tgz
 Patch:		c3270-3.3-fix-format-errors.patch
+Patch1:		c3270-readline8.patch
 Requires:	x3270 <= %{version}
 Requires:	readline
 BuildRequires:	autoconf
@@ -25,6 +26,7 @@ fields, color xterm emulation, highly configurable
 
 %prep
 %setup -q -n %{name}-3.3
+%patch 1 -p1
 
 %build
 %configure2_5x \

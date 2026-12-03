@@ -1,0 +1,11 @@
+--- a/c3270.c
++++ b/c3270.c
+@@ -92,7 +92,7 @@
+ static void stop_pager(void);
+ 
+ #if defined(HAVE_LIBREADLINE) /*[*/
+-static CPPFunction attempted_completion;
++static char **attempted_completion(const char *, int, int);
+ static char *completion_entry(const char *, int);
+ #endif /*]*/
+ 
